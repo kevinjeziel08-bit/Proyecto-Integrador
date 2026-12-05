@@ -57,8 +57,8 @@ proyecto-integrador-final/
 |   └── Captura de pantalla Utilidades.png
 ├── Mermaid/
 |   ├── Capturas/
-|        ├── Main.png
-|        └── Utilidades.png
+|       ├── Main.png
+|       └── Utilidades.png
 |   ├── Main.mmd
 |   └── utilidades.mmd
 ├── Proyecto Intregrador/
