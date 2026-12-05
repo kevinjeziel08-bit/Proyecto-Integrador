@@ -50,10 +50,18 @@ python main.py
 ```
 proyecto-integrador-final/
 ├── README.md
-├── capturas
-├── mermaid/
-├── capturas/
-├── proyecto intregrador
+├── Capturas/
+|   ├── Captura de pantalla Main.2.png
+|   └── Captura de pantalla Main.png
+|   └── Captura de pantalla Main_terminal.png
+|   └── Captura de pantalla Utilidades.png
+├── Mermaid/
+|   ├── Capturas/
+|        ├── Main.png
+|        └── Utilidades.png
+|   ├── Main.mmd
+|   └── utilidades.mmd
+├── Proyecto Intregrador/
 │   ├── main.py
 │   └── utilerias.py
 ```
