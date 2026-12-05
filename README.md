@@ -47,6 +47,7 @@ python main.py
 5. Usar el menú: primero la opción 1 (crear contraseña) y después la opción 2 (iniciar sesión).
 
 ## Estructura del repositorio
+```
 proyecto-integrador-final/
 ├── README.md
 ├── capturas
@@ -55,7 +56,7 @@ proyecto-integrador-final/
 ├── proyecto intregrador
 │   ├── main.py
 │   └── utilerias.py
-
+```
 
 ## Video de la exposición
 [Pegar aquí el enlace del video de YouTube (no listado) o Google Drive]
