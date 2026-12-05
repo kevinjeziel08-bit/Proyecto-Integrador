@@ -49,14 +49,13 @@ python main.py
 ## Estructura del repositorio
 proyecto-integrador-final/
 ├── README.md
-├── main.py
-├── utilidades.py
+├── capturas
+├── mermaid/
 ├── capturas/
-├── diagramas/
-│   ├── main.mermaid
-│   └── utilerias.mermaid
-└── prompts/
-└── prompts_utilizados.txt
+├── proyecto intregrador
+│   ├── main.py
+│   └── utilerias.py
+
 
 ## Video de la exposición
 [Pegar aquí el enlace del video de YouTube (no listado) o Google Drive]
