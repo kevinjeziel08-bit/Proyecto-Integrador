@@ -1,0 +1,30 @@
+flowchart TD
+    subgraph V["validar_contrasena(contrasena)"]
+        V1([Inicio]) --> V2["errores = lista vacía"]
+        V2 --> V3{"¿Menos de 8 caracteres?"}
+        V3 -- Sí --> V4["Agregar error a la lista"]
+        V3 -- No --> V5
+        V4 --> V5["Recorrer cada letra con for"]
+        V5 --> V6["Marcar si hay mayúscula o número"]
+        V6 --> V7{"¿Falta mayúscula o número?"}
+        V7 -- Sí --> V8["Agregar errores a la lista"]
+        V7 -- No --> V9
+        V8 --> V9[/Regresar errores/]
+        V9 --> V10([Fin])
+    end
+
+    subgraph H["generar_hash(texto)"]
+        H1([Inicio]) --> H2["Convertir texto a bytes con encode"]
+        H2 --> H3["Calcular SHA-256 con hashlib"]
+        H3 --> H4[/Regresar hash/]
+        H4 --> H5([Fin])
+    end
+
+    subgraph L["verificar_login(contrasena_ingresada, hash_guardado)"]
+        L1([Inicio]) --> L2["hash_nuevo = generar_hash(contrasena_ingresada)"]
+        L2 --> L3{"¿hash_nuevo es igual a hash_guardado?"}
+        L3 -- Sí --> L4[/Regresar True/]
+        L3 -- No --> L5[/Regresar False/]
+        L4 --> L6([Fin])
+        L5 --> L6
+    end
